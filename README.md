@@ -85,7 +85,7 @@ Classify Arabic text sentiment (Requires Bearer token)
 Detect dialect (MSA or Egyptian) (Requires Bearer token)
 ```json
 {
-  "text": "ازيك يا باشا؟"
+  "text": "ازيك ؟"
 }
 ```
 
